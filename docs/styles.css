@@ -18,7 +18,7 @@ body, h1, h2, h3, p, figure, dl, dd { margin: 0; }
 body { line-height: 1.65; }
 a { color: inherit; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
-section[id] { scroll-margin-top: 1rem; }
+section[id], summary[id] { scroll-margin-top: 1rem; }
 
 .wrap { width: min(100% - 6rem, 72rem); margin-inline: auto; }
 .skip {
@@ -166,7 +166,7 @@ nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-
 .mission-list { border-top: 1px solid var(--line); }
 .mission-list > div {
   display: grid;
-  grid-template-columns: 6rem minmax(0, 1fr);
+  grid-template-columns: min(6rem, 40%) minmax(0, 1fr);
   align-items: baseline;
   gap: .35rem 1rem;
   padding-block: .95rem;
@@ -328,6 +328,7 @@ nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-
 @media (max-width: 48rem) {
   .wrap { width: calc(100% - 2.5rem); }
   .header-inner { padding-block: .75rem .45rem; }
+  .brand-mark { display: none; }
   nav { flex: 1 1 100%; justify-content: space-between; }
   .nav-membership { padding-inline: .55rem; }
   .hero-photo { width: 100%; object-position: 28% center; }
@@ -337,10 +338,14 @@ nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-
   }
   .about, .section-split, .roster-grid { grid-template-columns: minmax(0, 1fr); }
 }
+@media (max-width: 25rem) {
+  .chair-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: .85rem; }
+  .portrait { width: min(7rem, 100%); }
+}
 @media (max-width: 23rem) {
   .wrap { width: calc(100% - 2rem); }
   nav { gap: .3rem; }
   nav a { font-size: .8rem; }
   .hero h1 { font-size: 2.4rem; }
-  .mission-list > div { grid-template-columns: 4.25rem minmax(0, 1fr); column-gap: .75rem; }
+  .mission-list > div { grid-template-columns: min(4.25rem, 40%) minmax(0, 1fr); column-gap: .75rem; }
 }
