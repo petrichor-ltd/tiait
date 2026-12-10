@@ -15,7 +15,7 @@ Taiwan International Association for Intelligent Technology
 
 ## GitHub Pages
 
-將 `docs/` 作為發布來源，在儲存庫的 **Settings → Pages** 選擇 **Deploy from a branch**，設定 `main` 分支與 `/docs` 目錄。
+將 `docs/` 作為發布來源，在儲存庫的 **Settings → Pages** 選擇 **Deploy from a branch**，設定 `master` 分支與 `/docs` 目錄。
 
 `resource/` 保存原始資料，含理監事聯絡欄位，已列入 `.gitignore`。上傳時只提交網站、README 與忽略規則，並確認原始資料未被納入儲存庫。
 

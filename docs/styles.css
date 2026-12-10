@@ -319,6 +319,7 @@ section[id], summary[id] { scroll-margin-top: 1rem; }
 .activity-group h4 { font-size: 1.25rem; letter-spacing: .045em; }
 .event-date { margin-bottom: .3rem; color: var(--deep-teal); font-size: .9rem; font-weight: 700; }
 .event-audience { margin-top: .3rem; color: var(--muted); font-weight: 650; }
+.membership { row-gap: 1.5rem; }
 .membership-list { align-self: start; }
 .membership-status {
   margin-top: 1rem;
@@ -336,6 +337,12 @@ section[id], summary[id] { scroll-margin-top: 1rem; }
   gap: 0 .65rem;
 }
 .fee-list dt { min-width: 4em; }
+.membership-rights {
+  grid-column: 1 / -1;
+  padding-top: .9rem;
+  border-top: 1px solid var(--line);
+}
+.membership-rights p { margin-top: .35rem; color: var(--muted); }
 .site-footer { background: var(--navy); color: #c7dbdf; padding-block: 1.55rem; }
 .footer-inner {
   display: flex;
