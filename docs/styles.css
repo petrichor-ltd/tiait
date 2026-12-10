@@ -14,7 +14,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-body, h1, h2, h3, p, figure, dl, dd { margin: 0; }
+body, h1, h2, h3, h4, p, figure, dl, dd { margin: 0; }
 body { line-height: 1.65; }
 a { color: inherit; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
@@ -32,7 +32,7 @@ section[id], summary[id] { scroll-margin-top: 1rem; }
 .skip:focus { transform: translateY(0); }
 
 .site-header { background: var(--paper); }
-.header-inner, .brand, nav { display: flex; align-items: center; }
+.header-inner, .brand, .header-inner nav { display: flex; align-items: center; }
 .header-inner {
   min-height: 4.75rem;
   flex-wrap: wrap;
@@ -54,8 +54,8 @@ section[id], summary[id] { scroll-margin-top: 1rem; }
   width: clamp(3.1rem, 5vw, 4rem);
   height: auto;
 }
-nav { flex-wrap: wrap; gap: .25rem clamp(.7rem, 2vw, 2rem); }
-nav a {
+.header-inner nav { flex-wrap: wrap; gap: .25rem clamp(.7rem, 2vw, 2rem); }
+.header-inner nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -65,7 +65,7 @@ nav a {
   font-weight: 650;
   white-space: nowrap;
 }
-nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.header-inner nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .nav-membership { padding-inline: 1rem; border: 1px solid #b9cece; border-radius: 5px; }
 
 .hero {
@@ -306,13 +306,36 @@ nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-
 .person-list dd span { display: block; color: var(--muted); font-size: .88rem; }
 .alternate-roster { margin-top: 1.35rem; }
 
-.activity-list article + article {
+.activity-group:not([hidden]) + .activity-group, .activity-list article + article {
   margin-top: 1.5rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--line);
 }
+.activity-group h3 {
+  margin-bottom: .75rem;
+  color: var(--deep-teal);
+  font-size: .9rem;
+}
+.activity-group h4 { font-size: 1.25rem; letter-spacing: .045em; }
 .event-date { margin-bottom: .3rem; color: var(--deep-teal); font-size: .9rem; font-weight: 700; }
+.event-audience { margin-top: .3rem; color: var(--muted); font-weight: 650; }
 .membership-list { align-self: start; }
+.membership-status {
+  margin-top: 1rem;
+  padding: .75rem .9rem;
+  border-inline-start: 3px solid var(--deep-teal);
+  background: var(--tint);
+  color: var(--muted);
+}
+.membership-status strong { color: var(--ink); }
+.fee-list { margin-top: .45rem; font-size: .9em; }
+.fee-list > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 .65rem;
+}
+.fee-list dt { min-width: 4em; }
 .site-footer { background: var(--navy); color: #c7dbdf; padding-block: 1.55rem; }
 .footer-inner {
   display: flex;
@@ -323,13 +346,14 @@ nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-
   font-size: .84rem;
 }
 .footer-name { color: white; font-weight: 700; font-size: .95rem; }
+.footer-links { display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; }
 .footer-inner a { text-decoration: none; white-space: nowrap; }
 
 @media (max-width: 48rem) {
   .wrap { width: calc(100% - 2.5rem); }
   .header-inner { padding-block: .75rem .45rem; }
   .brand-mark { display: none; }
-  nav { flex: 1 1 100%; justify-content: space-between; }
+  .header-inner nav { flex: 1 1 100%; justify-content: space-between; }
   .nav-membership { padding-inline: .55rem; }
   .hero-photo { width: 100%; object-position: 28% center; }
   .hero::after {
@@ -344,8 +368,8 @@ nav a:hover, .footer-inner a:hover { text-decoration: underline; text-underline-
 }
 @media (max-width: 23rem) {
   .wrap { width: calc(100% - 2rem); }
-  nav { gap: .3rem; }
-  nav a { font-size: .8rem; }
+  .header-inner nav { gap: .3rem; }
+  .header-inner nav a { font-size: .8rem; }
   .hero h1 { font-size: 2.4rem; }
   .mission-list > div { grid-template-columns: min(4.25rem, 40%) minmax(0, 1fr); column-gap: .75rem; }
 }
