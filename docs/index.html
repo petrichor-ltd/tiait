@@ -15,7 +15,7 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="TIAIT 字標與學會中英文名稱，背景為台北夜景。">
+  <meta property="og:image:alt" content="TIAIT 字標與學會中英文名稱，背景為藍色數位地球。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
   <link rel="stylesheet" href="./styles.css">
@@ -30,10 +30,11 @@
         <img class="brand-mark" src="./assets/tiait-mark.webp" alt="" width="486" height="180">
         <span>台灣智慧科技國際學會</span>
       </a>
-      <nav aria-label="主選單">
+      <nav class="home-nav" aria-label="主選單">
         <a href="#about">關於學會</a>
         <a href="#organization">組織與團隊</a>
         <a href="#milestones">活動</a>
+        <a href="./work-plan.html">工作計畫</a>
         <a class="nav-membership" href="#membership">入會資訊</a>
         <a href="#contact">聯絡方式</a>
       </nav>
@@ -43,8 +44,8 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <picture>
-        <source media="(max-width: 48rem)" srcset="./assets/taipei-night-mobile.webp">
-        <img class="hero-photo" src="./assets/taipei-night.webp" alt="" fetchpriority="high">
+        <source media="(max-width: 48rem)" srcset="./assets/technology-globe-mobile.webp">
+        <img class="hero-photo" src="./assets/technology-globe.webp" alt="" fetchpriority="high">
       </picture>
       <div class="wrap hero-inner">
         <div class="hero-mark"><img src="./assets/tiait-mark.webp" alt="TIAIT" width="486" height="180"></div>
@@ -57,7 +58,8 @@
     <section class="section wrap about" id="about" aria-labelledby="about-title">
       <h2 class="about-heading" id="about-title">關於學會</h2>
       <div>
-        <p class="lead">匯集學研與產業人才，推動智慧科技研究、技術創新與實務應用，並拓展國際交流。</p>
+        <h3>設立目的與宗旨</h3>
+        <p class="section-note">本學會以結合智慧科技領域之專家學者與產業精英，推動學術研究、技術創新、產學落地應用及國際交流，進而提升國家整體競爭力為宗旨。</p>
         <div class="english-overview" lang="en">
           <h3>English overview</h3>
           <p>Founded by doctoral alumni of National Changhua University of Education, TIAIT brings together researchers and industry professionals in Taiwan. Its focus areas include smart manufacturing, AI, the Internet of Things, mechatronics, automation, and data science. The association aims to connect research with industry practice and expand international collaboration.</p>
@@ -65,20 +67,19 @@
         <p class="section-note">學會由國立彰化師範大學電機與機械科技學系博士班校友共同發起，於 <time datetime="2026-09-22">2026 年 9 月 22 日</time>舉行成立大會。</p>
         <a class="source-link" href="https://www.ncue.edu.tw/p/406-1000-35161,r93.php?Lang=zh-tw">彰化師大成立報導</a>
       </div>
-      <dl class="mission-list">
-        <div>
-          <dt>技術交流</dt>
-          <dd>促進智慧製造、人工智慧、物聯網、機電整合、自動化與資料科學的交流。章程列出研討會、論壇及工作坊等交流方式。</dd>
-        </div>
-        <div>
-          <dt>產學合作</dt>
-          <dd>以技術媒合、專題研究與實證示範為合作方向，促進研發團隊與產業夥伴共同驗證解決方案。</dd>
-        </div>
-        <div>
-          <dt>人才交流</dt>
-          <dd>促進校友、學生、學界與產業的交流，並以培訓、參訪、成果發表與國際互訪為發展方向。</dd>
-        </div>
-      </dl>
+      <div>
+        <h3>學會任務</h3>
+        <ol class="mission-tasks">
+          <li>辦理智慧科技相關研討會、論壇、演講、工作坊與教育訓練。</li>
+          <li>促進智慧製造、人工智慧、物聯網、機電整合、自動化、資料科學等領域之技術交流與應用推廣。</li>
+          <li>推動產學合作、技術媒合、專題研究、實證示範與共同計畫。</li>
+          <li>建置校友、在學生、學界與產業之交流平台，促進資源共享與合作網絡。</li>
+          <li>出版會訊、研究報告、活動成果或其他宣導資料，提升社會大眾對智慧科技之認識。</li>
+          <li>辦理參訪、競賽、成果發表、國際交流與友好團體互訪等活動。</li>
+          <li>接受政府機關、學校或企業委託辦理與智慧科技相關之研究、評估、顧問或服務。</li>
+          <li>其他符合本會宗旨之事項。</li>
+        </ol>
+      </div>
     </section>
 
     <section class="section section-tint" id="organization" aria-labelledby="organization-title">
@@ -87,6 +88,12 @@
           <h2 id="organization-title">組織架構</h2>
           <p class="section-note">會員大會為最高權力機構，由會員選出理事和監事。理事會推動會務，監事會監督執行與審核決算。</p>
           <p class="section-note">理事長對外代表學會。秘書長與財務長依章程協助處理會務。</p>
+          <dl class="officer-list">
+            <div><dt>秘書長</dt><dd>賴政昌</dd></div>
+            <div><dt>副秘書長</dt><dd>王耀武</dd></div>
+            <div><dt>財務長</dt><dd>張慧鈴</dd></div>
+            <div><dt>活動長</dt><dd>盧立展</dd></div>
+          </dl>
           <a class="source-link" href="#roster-summary">查看第一屆理監事名單</a>
         </div>
         <figure class="org-card">
@@ -113,11 +120,18 @@
       <article class="chair-card">
         <img class="portrait" src="./assets/chair-lin.webp" alt="林峯鈺理事長" width="480" height="600" loading="lazy" decoding="async">
         <div class="chair-copy">
-          <p class="chair-role">第一屆理事長</p>
+          <p class="chair-role">第一屆創會理事長</p>
           <h3>林峯鈺</h3>
           <p>頂郁企業股份有限公司總經理</p>
-          <p>國立彰化師範大學企業管理學系碩士班校友，獲選彰化師大 2026 年度傑出校友。</p>
-          <a class="source-link" href="https://www.ba.ncue.edu.tw/?aid=104&amp;iid=217&amp;page_name=detail&amp;pid=0">彰化師大傑出校友公告</a>
+          <ul class="chair-credentials">
+            <li>臺中市化粧品工業同業公會第六屆理事長</li>
+            <li>國立彰化師範大學電機與機械科技學系博士班</li>
+            <li>國立彰化師範大學 IMBA 碩士班校友</li>
+            <li>國立彰化師範大學 115 年度傑出校友（創校 55 週年）</li>
+            <li>國立彰化師範大學校友總會第八屆理事</li>
+            <li>國立彰化師範大學傑出校友發展協會第六屆監事</li>
+          </ul>
+          <p>專業領域包括企業經營管理、智慧製造、產業數位轉型、國際市場拓展及產學合作。</p>
         </div>
       </article>
       <details class="roster">
@@ -132,7 +146,7 @@
               <div><dt>理事</dt><dd><strong>陳柏翔</strong><span>南開科技大學車輛工程系助理教授</span></dd></div>
               <div><dt>理事</dt><dd><strong>廖俊忠</strong><span>勝合科技有限公司總經理</span></dd></div>
               <div><dt>理事</dt><dd><strong>林恩旭</strong><span>廣丞建築師事務所</span></dd></div>
-              <div><dt>理事</dt><dd><strong>陳昌隆</strong></dd></div>
+              <div><dt>理事</dt><dd><strong>陳昌隆</strong><span>良美燈業科技有限公司</span></dd></div>
               <div><dt>理事</dt><dd><strong>林經協</strong><span>眾富應用興業有限公司</span></dd></div>
               <div><dt>理事</dt><dd><strong>盧坤平</strong><span>啟文精密工業股份有限公司總經理</span></dd></div>
             </dl>
@@ -160,7 +174,11 @@
 
     <section class="section section-tint" id="milestones" aria-labelledby="milestones-title">
       <div class="wrap section-split">
-        <h2 id="milestones-title">學會活動</h2>
+        <div>
+          <h2 id="milestones-title">學會活動</h2>
+          <a class="source-link" href="./activities.html">查看活動詳情與照片</a><br>
+          <a class="source-link" href="./work-plan.html">查看年度工作計畫</a>
+        </div>
         <div class="activity-list">
           <section class="activity-group" id="upcoming-events" aria-labelledby="upcoming-events-title">
             <h3 id="upcoming-events-title">活動公告</h3>
@@ -170,11 +188,21 @@
               <p class="event-audience">受邀對象為師長及博士班學長姐。</p>
               <p class="section-note">學會與國立彰化師範大學電機與機械科技學系 115 級博士班共同主辦，感謝師長的教導與學長姐的提攜，並分享學習心得。</p>
               <p class="section-note">地點為淺田屋日式料理（彰化市延平路 519 號）。</p>
+              <a class="event-preview" href="./activities.html#doctoral-dinner" aria-label="查看博士班感恩餐會邀請函與活動資訊">
+                <img src="./assets/dinner-invitation.webp" alt="博士班感恩餐會正式邀請函" width="1086" height="1448" loading="lazy" decoding="async">
+              </a>
             </article>
           </section>
           <section class="activity-group" aria-labelledby="activity-archive-title">
             <h3 id="activity-archive-title">活動紀事</h3>
             <div id="activity-archive">
+              <article>
+                <p class="event-date"><time datetime="2026-09-22">2026 年 9 月 22 日</time></p>
+                <h4>成立大會暨第一屆第一次會員大會</h4>
+                <a class="event-preview" href="./activities.html#founding" aria-label="查看成立大會紀事與照片">
+                  <img src="./assets/founding-assembly.webp" alt="台灣智慧科技國際學會成立大會與會人員合影" width="1600" height="1200" loading="lazy" decoding="async">
+                </a>
+              </article>
               <article>
                 <h4>支持彰化師大學生就學</h4>
                 <p class="section-note">學會成立之初捐贈新臺幣 10 萬元給彰化師大「萬人點燈 聚沙成塔」計畫，協助有經濟需要的學生就學。</p>
@@ -189,7 +217,7 @@
     <section class="section wrap section-split membership" id="membership" aria-labelledby="membership-title">
       <div>
         <h2 id="membership-title">入會資訊</h2>
-        <p class="section-note">個人與團體可依章程填具入會申請書，經理事會審查通過並繳費後入會。贊助會員須提出申請並經理事會審查。</p>
+        <p class="section-note">依學會章程第二章第七條，個人與團體可填具入會申請書，經理事會審查通過並繳費後入會。贊助會員須提出申請並經理事會審查。</p>
         <p class="membership-status"><strong>申請方式待公告</strong><br>入會申請書將另行公布。入會問題請<a href="#contact">聯絡學會</a>。</p>
       </div>
       <dl class="mission-list membership-list">
@@ -235,6 +263,7 @@
           <dl class="contact-details">
             <div><dt>地址</dt><dd>臺中市大里區福德路69號</dd></div>
             <div><dt>聯絡人</dt><dd>林峯鈺</dd></div>
+            <div><dt>會務聯絡</dt><dd>秘書長賴政昌、副秘書長王耀武</dd></div>
             <div><dt>室內電話</dt><dd><a href="tel:+886424063459;ext=158">04-24063459 分機 158</a></dd></div>
             <div><dt>傳真</dt><dd>04-24071829</dd></div>
             <div><dt>電子信箱</dt><dd><a href="mailto:WILLIAM@ZENNA.COM.TW">WILLIAM@ZENNA.COM.TW</a></dd></div>
@@ -251,6 +280,8 @@
         <p lang="en">Taiwan International Association for Intelligent Technology</p>
       </div>
       <nav class="footer-links" aria-label="頁尾導覽">
+        <a href="./activities.html">學會活動</a>
+        <a href="./work-plan.html">工作計畫</a>
         <a href="#membership">入會資訊</a>
         <a href="#contact">聯絡方式</a>
         <a href="#top">回到頁首 <span aria-hidden="true">↑</span></a>
