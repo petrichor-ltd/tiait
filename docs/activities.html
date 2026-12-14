@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="台灣智慧科技國際學會活動公告與紀事，包含博士班感恩餐會、成立大會及籌備資料。">
   <title>學會活動｜台灣智慧科技國際學會</title>
+  <link rel="canonical" href="https://petrichor-ltd.github.io/tiait/activities.html">
   <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
   <link rel="stylesheet" href="./styles.css">
   <script src="./events.js" defer></script>
@@ -30,20 +31,30 @@
     <header class="page-intro">
       <div class="wrap">
         <h1>學會活動</h1>
+        <nav class="page-index" aria-label="活動索引">
+          <a href="#doctoral-dinner">博士班感恩餐會</a>
+          <a href="#founding">成立大會</a>
+          <a href="#preparatory-meetings">成立籌備</a>
+        </nav>
       </div>
     </header>
 
     <div class="wrap page-content">
       <section class="page-section" id="upcoming-events" aria-labelledby="upcoming-events-title">
-        <h2 id="upcoming-events-title">活動公告</h2>
-        <article id="doctoral-dinner" data-archive-after="2026-12-30T00:00:00+08:00" aria-labelledby="doctoral-dinner-title">
-          <h3 id="doctoral-dinner-title">博士班感恩餐會</h3>
-          <p class="event-date"><time datetime="2026-12-29T18:00:00+08:00">2026 年 12 月 29 日（二）18:00</time></p>
-          <p class="event-audience">受邀對象為師長及博士班學長姐。</p>
-          <p class="section-note">學會與國立彰化師範大學電機與機械科技學系 115 級博士班共同主辦，感謝師長的教導與學長姐的提攜，並分享學習心得。</p>
-          <p class="section-note">地點為淺田屋日式料理（彰化市延平路 519 號）。</p>
-          <figure class="event-media event-poster">
-            <a href="./assets/dinner-invitation.webp" aria-label="查看原尺寸博士班感恩餐會邀請函">
+        <h2 id="upcoming-events-title">餐會資訊</h2>
+        <article class="event-feature" id="doctoral-dinner" data-archive-after="2026-12-30T00:00:00+08:00" aria-labelledby="doctoral-dinner-title">
+          <div>
+            <h3 id="doctoral-dinner-title">博士班感恩餐會</h3>
+            <p class="event-status" hidden>邀請函存檔</p>
+            <p class="event-date"><time datetime="2026-12-29T18:00:00+08:00">2026 年 12 月 29 日（二）18:00</time></p>
+            <p class="event-audience">受邀對象為師長及博士班學長姐。</p>
+            <p class="section-note">學會與國立彰化師範大學電機與機械科技學系 115 級博士班共同主辦，感謝師長的教導與學長姐的提攜，並分享學習心得。</p>
+            <p class="section-note">地點為淺田屋日式料理（彰化縣彰化市延平路 519 號）。</p>
+            <p class="section-note">餐廳電話 <a href="tel:+88647115617">04-7115617</a>。</p>
+          </div>
+          <figure class="event-poster">
+            <a class="poster-link" href="./assets/dinner-invitation.webp">
+              <span>查看邀請函大圖</span>
               <img src="./assets/dinner-invitation.webp" alt="博士班感恩餐會邀請函，主題為「感恩師長・傳承情誼」" width="1086" height="1448">
             </a>
           </figure>
@@ -56,8 +67,16 @@
           <article id="founding" aria-labelledby="founding-assembly-title">
             <h3 id="founding-assembly-title">成立大會（第一屆第一次會員大會）</h3>
             <p class="event-date"><time datetime="2026-09-22">2026 年 9 月 22 日（二）</time></p>
-            <p class="section-note">學會由國立彰化師範大學電機與機械科技學系博士班歷屆校友共同發起，於全國麗園大飯店（彰化縣花壇鄉花南路 33 號）舉行成立大會，並在第一屆第一次會員大會通過學會章程。</p>
-            <p class="section-note">依會前邀請卡，大會自 17:00 開始報到，議程包括選舉理監事、第一屆第一次會員大會及理監事聯席會。</p>
+            <p class="section-note">學會由國立彰化師範大學電機與機械科技學系博士班歷屆校友共同發起，於全國麗園大飯店（彰化縣花壇鄉橋頭村花南路 33 號）舉行成立大會，並在第一屆第一次會員大會通過學會章程。</p>
+            <details class="event-agenda">
+              <summary>查看邀請卡所列議程</summary>
+              <dl>
+                <div><dt>17:00</dt><dd>報到</dd></div>
+                <div><dt>17:00–17:30</dt><dd>選舉理監事</dd></div>
+                <div><dt>17:30–18:00</dt><dd>第一屆第一次會員大會及理事、監事會議</dd></div>
+                <div><dt>18:00</dt><dd>晚宴</dd></div>
+              </dl>
+            </details>
             <p class="section-note">學會成立之初捐贈新臺幣 10 萬元給彰化師大「萬人點燈 聚沙成塔」就學扶助計畫。首屆理事長林峯鈺代表學會捐贈，校友服務中心主任鄭曜忠代表學校受贈並致贈感謝狀。</p>
             <a class="source-link" href="https://www.ncue.edu.tw/p/406-1000-35161,r93.php?Lang=zh-tw">彰化師大成立與捐贈報導</a>
             <div class="event-media event-gallery">
@@ -70,10 +89,10 @@
                 <figcaption>彰化師大校友服務中心致贈感謝狀，由學會代表接受。</figcaption>
               </figure>
               <figure>
-                <a href="./assets/founding-invitation.webp" aria-label="查看成立大會邀請卡正面大圖">
+                <a class="poster-link" href="./assets/founding-invitation.webp">
                   <img src="./assets/founding-invitation.webp" alt="成立大會暨第一屆第一次會員大會邀請卡正面" width="1064" height="760" loading="lazy">
+                  <span>查看成立大會邀請卡大圖</span>
                 </a>
-                <figcaption>成立大會邀請卡正面。</figcaption>
               </figure>
             </div>
           </article>
